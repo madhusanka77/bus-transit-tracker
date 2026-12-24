@@ -1,41 +1,47 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
+# Local configuration and build outputs
+.audit-work/
+.claude/
+.codex/
+.env
+.env.*
+.envrc
+!.env.example
+.npmrc
+.idea/
+.vscode/
+.DS_Store
 node_modules/
-
-# Expo
-.expo/
 dist/
-web-build/
-expo-env.d.ts
+.expo/
+*.log
+*.bundle
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
+# Local accounts, route catalog, GPS history and backups
+*.sqlite*
+*.db
+*.db-*
+location_history*.json*
+*.sql
+
+# Private keys and service credentials
+*.pem
+*.key
+*.pfx
+*.crt
+*.cer
+*.der
+*.csr
+*.cert
+*.jwk
+*.pkcs12
 *.p8
 *.p12
-*.key
+*.jks
+*.keystore
 *.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
+credentials.json
+google-services.json
+GoogleService-Info.plist
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json

@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Busline",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/busline.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Find nearby stops or share your bus location when you start a driver trip."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#235bf5",
+        "foregroundImage": "./assets/mark.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/tab.png"
+    }
+  }
+}
