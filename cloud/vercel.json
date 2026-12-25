@@ -1,6 +1,9 @@
 {
   "regions": ["bom1"],
-  "rewrites": [{ "source": "/admin", "destination": "/index.html" }],
+  "rewrites": [
+    { "source": "/assets/node_modules/:path*", "destination": "/fonts/:path*" },
+    { "source": "/admin", "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

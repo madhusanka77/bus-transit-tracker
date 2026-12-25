@@ -17,9 +17,10 @@ $env:EXPO_PUBLIC_TRANSPORT = 'vercel'
 $env:EXPO_NO_DOTENV = '1'
 Remove-Item Env:EXPO_PUBLIC_SERVER_URL -ErrorAction SilentlyContinue
 .\node_modules\.bin\expo.cmd export --platform web --output-dir ../cloud/public
+node ../cloud/prepare-fonts.cjs
 ```
 
-Deploy from the `cloud` directory only. Link the existing Vercel project, select the Other preset, use `npm ci --ignore-scripts`, leave the build command empty and set the output directory to `public`. The deployment includes `api/`, `lib/`, `generated/`, the package files, `vercel.json`, and the exported HTML, scripts, fonts, map and favicon in `public/`. Check that all four fonts under `public/assets/node_modules` are included when using an uploader that ignores dependencies. Exclude the Netlify files `_headers` and `_redirects`. Never upload the repository root, local database, credential files or development environment.
+Deploy from the `cloud` directory only. Link the existing Vercel project, select the Other preset, use `npm ci --ignore-scripts`, leave the build command empty and set the output directory to `public`. The deployment includes `api/`, `lib/`, `generated/`, the package files, `vercel.json`, and the exported HTML, scripts, fonts, map and favicon in `public/`. Include `public/fonts/` so the asset rewrite can serve Expo fonts even when the uploader ignores dependencies. Exclude the Netlify files `_headers` and `_redirects`. Never upload the repository root, local database, credential files or development environment.
 
 The Vercel web build derives the server origin from the browser. For a separate native build set `EXPO_PUBLIC_TRANSPORT=vercel` and `EXPO_PUBLIC_SERVER_URL=https://busline-colombo.vercel.app` at build time. Retain the existing native map configuration.
 
