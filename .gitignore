@@ -1,5 +1,9 @@
 # Local configuration and build outputs
 .audit-work/
+.vercel/
+cloud/public/
+cloud/generated/
+*.credentials.txt
 .netlify/
 .signing/
 dist-android/

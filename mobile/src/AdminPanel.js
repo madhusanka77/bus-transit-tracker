@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { View, ScrollView, TextInput, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { io } from 'socket.io-client';
+import { connect as io } from './transport';
 import { serverUrl } from './useTracker';
 import RouteAdmin from './RouteAdmin';
 import { blue, ink, muted, line, row, Button, Icon, Label, floating } from './ui';

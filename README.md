@@ -1,5 +1,7 @@
 # Busline
 
+The [live Vercel site](https://busline-colombo.vercel.app) and [admin panel](https://busline-colombo.vercel.app/admin) use the same HTTPS origin. See [cloud deployment](cloud/README.md) for the production build, backend and operator notes.
+
 See [DEPLOYMENT.md](DEPLOYMENT.md) for the existing Netlify and Expo projects, release settings and migration from the Route 177 prototype.
 
 An Expo app and Socket.IO server. Tap the route number to select a trip. Drivers must stop sharing before switching. Each direction supports a separate simultaneous live bus. Authorized drivers can select any available route. Demo mode runs locally at a simulated 32 km/h and never sends simulated locations to the server.

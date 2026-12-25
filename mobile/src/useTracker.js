@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Platform } from 'react-native';
 import * as Location from 'expo-location';
-import { io } from 'socket.io-client';
+import { connect as io } from './transport';
 import { routes, fromCatalog } from './route';
 
 export function serverUrl() {

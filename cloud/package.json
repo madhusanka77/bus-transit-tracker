@@ -1,0 +1,6 @@
+{
+  "name": "busline-cloud",
+  "private": true,
+  "scripts": { "prepare-site": "node prepare.cjs", "test": "node --test test/*.test.js" },
+  "dependencies": { "@vercel/blob": "3.0.1", "@vercel/functions": "4.0.8" }
+}
