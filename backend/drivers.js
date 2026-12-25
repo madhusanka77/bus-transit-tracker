@@ -13,7 +13,7 @@ const hash = (password, salt) =>
   });
 const valid = (id) => typeof id === 'string' && /^[a-z0-9_-]{3,32}$/.test(id);
 
-function openDrivers(file = path.join(__dirname, 'drivers.sqlite'), admin = false) {
+function openDrivers(file = path.join(process.env.BUSLINE_DATA_DIR || __dirname, 'drivers.sqlite'), admin = false) {
   const db = new DatabaseSync(file);
   const table = admin ? 'admins' : 'drivers';
   db.exec(

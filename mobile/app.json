@@ -1,25 +1,40 @@
 {
   "expo": {
     "name": "Busline",
-    "slug": "mobile",
+    "slug": "bus-transit-tracker",
+    "owner": "prathums-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/busline.png",
     "userInterfaceStyle": "light",
     "ios": {
+      "bundleIdentifier": "com.transittracker.app",
       "supportsTablet": true,
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "Find nearby stops or share your bus location when you start a driver trip."
       }
     },
     "android": {
+      "package": "com.transittracker.app",
+      "versionCode": 2,
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
       "adaptiveIcon": {
         "backgroundColor": "#235bf5",
         "foregroundImage": "./assets/mark.png"
       }
     },
     "web": {
+      "bundler": "metro",
+      "output": "single",
       "favicon": "./assets/tab.png"
-    }
+    },
+    "extra": {
+      "eas": { "projectId": "b0e34e05-85a7-4fa6-9674-c5becdc145a4" }
+    },
+    "plugins": [
+      ["expo-location", {
+        "locationWhenInUsePermission": "Find nearby stops or share your bus location when you start a driver trip."
+      }]
+    ]
   }
 }

@@ -1,5 +1,7 @@
 # Busline
 
+See [DEPLOYMENT.md](DEPLOYMENT.md) for the existing Netlify and Expo projects, release settings and migration from the Route 177 prototype.
+
 An Expo app and Socket.IO server. Tap the route number to select a trip. Drivers must stop sharing before switching. Each direction supports a separate simultaneous live bus. Authorized drivers can select any available route. Demo mode runs locally at a simulated 32 km/h and never sends simulated locations to the server.
 
 ## Manage routes

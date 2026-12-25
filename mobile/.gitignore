@@ -6,6 +6,11 @@ node_modules/
 # Expo
 .expo/
 dist/
+dist-android/
+.netlify/
+.signing/
+*.apk
+*.aab
 web-build/
 expo-env.d.ts
 

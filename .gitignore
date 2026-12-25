@@ -1,5 +1,12 @@
 # Local configuration and build outputs
 .audit-work/
+.netlify/
+.signing/
+dist-android/
+releases/
+deployment-proof/
+*.apk
+*.aab
 .claude/
 .codex/
 .env

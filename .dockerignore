@@ -1,0 +1,19 @@
+# Build with the repository root as context. Include only runtime inputs.
+**
+!backend/
+backend/**
+!backend/package*.json
+!backend/*.js
+!mobile/
+mobile/**
+!mobile/src/
+mobile/src/**
+!mobile/src/route.js
+!mobile/src/*.json
+!mobile/dist/
+!mobile/dist/**
+**/.env*
+**/*.sqlite*
+**/location_history*.json*
+**/*.key
+**/*.pem

@@ -35,7 +35,7 @@ function validate(number, stops) {
   }
 }
 
-function openCatalog(file = path.join(__dirname, 'drivers.sqlite')) {
+function openCatalog(file = path.join(process.env.BUSLINE_DATA_DIR || __dirname, 'drivers.sqlite')) {
   const db = new DatabaseSync(file);
   db.exec('CREATE TABLE IF NOT EXISTS route_catalog (id INTEGER PRIMARY KEY, data TEXT NOT NULL)');
   const initial = routes.map(({ number, busId, stops }) => ({ number, busId, stops }));

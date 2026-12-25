@@ -1,0 +1,10 @@
+[build]
+  base = "mobile"
+  ignore = 'test -z "$EXPO_PUBLIC_SERVER_URL"'
+  command = "node scripts/check-release-config.cjs && npm run build:web"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Expo copies mobile/public/_redirects and _headers into dist.
